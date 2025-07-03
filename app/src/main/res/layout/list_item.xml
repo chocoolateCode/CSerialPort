@@ -12,9 +12,10 @@
         android:text="ShineButton"
         android:id="@+id/text_item_id"
         android:padding="10dp" />
+
     <com.sackcentury.shinebuttonlib.ShineButton
-        android:layout_width="50dp"
-        android:layout_height="50dp"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
         android:layout_margin="20dp"
         android:layout_gravity="right"
         android:id="@+id/po_image"
